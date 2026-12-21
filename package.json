@@ -10,7 +10,8 @@
     "opencode",
     "subagents",
     "observability",
-    "agents"
+    "agents",
+    "transcripts"
   ],
   "engines": {
     "bb": ">=0.47",
@@ -18,7 +19,7 @@
   },
   "bb": {
     "name": "Subagents Watcher",
-    "description": "Watch OMP and OpenCode subagents inside BB. Toggle OMP and OpenCode independently in plugin settings (both enabled by default).",
+    "description": "Watch OMP and OpenCode subagents from one thread panel: live roster, transcripts, tokens, cost, and messages.",
     "branding": {
       "icon": "Bot"
     },
@@ -27,6 +28,17 @@
     "host": "./src/host.ts",
     "skills": [
       "skills"
+    ]
+  },
+  "bbMarketplace": {
+    "category": "thread-content",
+    "secondaryCategories": [
+      "agents-and-providers",
+      "token-usage-and-limits"
+    ],
+    "screenshots": [
+      "./screenshots/roster.png",
+      "./screenshots/transcript.png"
     ]
   },
   "scripts": {
